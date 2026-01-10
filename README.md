@@ -60,7 +60,7 @@ node dbAgent.js
 ```
 
 ### 5. Test the API in Postman
-1. Import `postman/Postman_Database_Agent_Collection.json` into Postman
+1. Import `postman/database-agent-api.postman_collection.json` into Postman
 2. Start with the **Status Check** request
 3. Try the sample queries or use your own database queries
 
@@ -102,8 +102,8 @@ curl -X POST http://localhost:3000/api/procedure \
 node-data/
 ├── dbAgent.js              # Main database agent server
 ├── package.json            # Dependencies
-├── Postman_Database_Agent_Collection.json # Postman collection
 ├── postman/
+│   ├── database-agent-api.postman_collection.json # Postman collection
 │   └── postman-dbagent-package.js # Postman package module
 ├── db/                     # Database files
 │   ├── database_schema.sql # Complete database schema
@@ -140,7 +140,7 @@ const procResults = await execProcedure("GetAllUsers", []);
 ```
 
 ### Integration
-The usage of this package is demonstrated in the `Postman_Database_Agent_Collection.json` collection, which includes:
+The usage of this package is demonstrated in the `database-agent-api.postman_collection.json` collection, which includes:
 - **Raw script examples** - Shows how to copy-paste the functions directly
 - **Package import examples** - Shows how to use it as a Postman package
 - **Complete test scenarios** - Demonstrates both SQL queries and stored procedure calls
